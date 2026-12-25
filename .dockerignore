@@ -1,0 +1,9 @@
+.env
+.env.*
+agentic
+**/__pycache__
+**/*.pyc
+**/*.egg-info
+**/*.pdf
+.git
+

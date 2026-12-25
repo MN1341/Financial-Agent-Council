@@ -1,0 +1,30 @@
+
+[
+  {
+    "title": "CSRD & IFRS S2 Compliance Automation Platform",
+    "department": "Finance & Sustainability",
+    "vendor": "GreenLedger AI",
+    "amount": 120000,
+    "expected_annual_benefit": 85000,
+    "project_year": 3,
+    "description": "Procure a 3-year enterprise SaaS platform to automate Scope 1-3 GHG data collection"
+  },
+  {
+    "title": "Team BI & Variance Dashboard Add-on",
+    "department": "FP&A",
+    "vendor": "Metabase Pro",
+    "amount": 18000,
+    "expected_annual_benefit": 30000,
+    "project_year": 2,
+    "description": "Upgrade internal FP&A reporting dashboards to automate monthly budget-vs-actual"
+  },
+  {
+    "title": "Unverified AI Trading Signal Vendor",
+    "department": "Treasury",
+    "vendor": "AlphaBot Signals",
+    "amount": 65000,
+    "expected_annual_benefit": 40000,
+    "project_year": 2,
+    "description": "Subscribe to a new external cloud API providing automated FX hedging signals"
+  }
+]

@@ -1,0 +1,7 @@
+langchain==1.7.1
+langchain-core==1.9.6
+langchain-groq==1.2.1
+pydantic==2.14.4
+pydantic-settings==2.16.4
+groq==1.7.0
+ddgs==9.16.1

@@ -1,0 +1,11 @@
+services:
+  financial_agent_council:
+    build: .
+    container_name: financial_agent_council
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: ["--case", "0", "--demo"]
+    env_file:
+      - .env

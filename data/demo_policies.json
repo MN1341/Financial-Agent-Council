@@ -1,0 +1,22 @@
+[
+  {
+    "id": "POL-DOA-01",
+    "topic": "Fictional approval limits",
+    "rule": "For this simulation, manager approval applies up to 25000, CFO approval up to 100000, and committee review above that.",
+    "status": "approved",
+    "environment": "simulation",
+    "source": "Fictional training policy, version 1",
+    "parameters": {"manager_max": 25000, "cfo_max": 100000},
+    "keywords": ["approval", "doa", "budget"]
+  },
+  {
+    "id": "POL-ROI-02",
+    "topic": "Fictional investment hurdles",
+    "rule": "For this simulation, use a 10% discount rate, minimum ROI of 20%, positive NPV and maximum payback of 24 months.",
+    "status": "approved",
+    "environment": "simulation",
+    "source": "Fictional training policy, version 1",
+    "parameters": {"discount_rate": 0.1, "min_roi_percent": 20, "max_payback_months": 24},
+    "keywords": ["roi", "npv", "payback", "investment"]
+  }
+]
